@@ -836,7 +836,7 @@ a.contact-item:hover { background: rgba(61, 123, 255, 0.09); }
 .footer-meta {
   grid-column: 1 / -1;
   font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.08em;
-  color: rgba(141, 155, 184, 0.7);
+  color: #9aa8c4;
   padding-top: 1.2rem;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
 }
